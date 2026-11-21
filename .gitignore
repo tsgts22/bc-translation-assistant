@@ -1,0 +1,18 @@
+# The tools folder
+.tools
+.snapshots
+launch.json
+rad.json
+
+# vscode folder
+**/.vscode/
+
+### AL ###
+#Symbols folders
+**/.alpackages/
+**/.alcache/
+**/.altemplates/
+**/.altestrunner/
+
+# Application file
+*.app
