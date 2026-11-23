@@ -35,7 +35,7 @@ table 50004 "Translation Entry"
 
             trigger OnValidate()
             begin
-                if "Target Text" <> xRec."Target Text" then begin
+                if ("Target Text" <> xRec."Target Text") and (xRec."Target Text" <> '') then begin
                     Clear("AI Suggestion");
                     Clear("AI Score");
                 end;
