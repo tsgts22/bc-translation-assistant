@@ -37,7 +37,7 @@ Translation Setup contains the global configuration used by the application.
 
 Available settings include:
 
-- Default Language – the default target language used by the translation workflow.
+- Target Language Code – the default target language used by the translation workflow.
 - Auto Import – enables automatic XLF import after a successful extension deployment.
 - Auto Translate – enables automatic translation using the Translation Glossary and the configured AI provider after a successful XLF import.
 - AI Provider – selects the AI translation provider.
