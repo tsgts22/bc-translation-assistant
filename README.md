@@ -6,8 +6,6 @@ The application provides a centralized translation management workflow with XLF 
 
 The solution is designed to simplify localization workflows, reduce repetitive manual translation work, and maintain consistent translations across multiple applications and languages.
 
----
-
 ## Features
 
 - Translation application management.
@@ -27,15 +25,11 @@ The solution is designed to simplify localization workflows, reduce repetitive m
 - Automated translation import after extension deployment.
 - Configurable application and translation settings.
 
----
-
 ## Getting Started
 
 To start using the application, configure the translation settings, register the extensions you want to translate, and import their XLF translation files.
 
 The following sections describe the main configuration and translation workflow.
-
----
 
 ## Translation Setup
 
@@ -54,8 +48,6 @@ Available settings include:
 
 ![TranslationSetup](docs/TranslationSetup.png)
 
----
-
 ## Language Configuration
 
 Business Central languages must have a corresponding XLF language code configured.
@@ -65,8 +57,6 @@ The Translation XLF Code field is used to identify the language in XLF files.
 The configured language codes are used during XLF import and export to identify the source and target languages.
 
 ![LanguageConfiguration](docs/LanguageConfiguration.png)
-
----
 
 ## Translation Applications
 
@@ -84,8 +74,6 @@ Applications can be registered and managed independently, allowing translations 
 
 ![TranslationApps](docs/TranslationApps.png)
 ![TranslationAppCard](docs/TranslationAppCard.png)
-
----
 
 ## XLF Import
 
@@ -110,8 +98,6 @@ When the source text changes, the previous translation is cleared and the entry 
 
 ![XLFImportWindow](docs/XLFImportWindow.png)
 ![XLFImport](docs/XLFImport.png)
-
----
 
 ## Translation Entries
 
@@ -145,8 +131,6 @@ Obsolete entries are retained in the database rather than physically deleted.
 
 ![TranslationEntries](docs/TranslationEntries.png)
 
----
-
 ## Translation Glossary
 
 The Translation Glossary stores predefined translations for frequently used terms.
@@ -156,8 +140,6 @@ Glossary translations are applied before AI translation, helping maintain consis
 When a matching glossary entry is found, its predefined translation is applied directly without sending that entry to the AI provider.
 
 ![TranslationGlossary](docs/TranslationGlossary.png)
-
----
 
 ## AI Translation
 
@@ -186,8 +168,6 @@ AI-generated translations are not automatically accepted when their confidence s
 
 ![AITranlation](docs/AITranlation.png)
 
----
-
 ## Translation Review
 
 AI translations that do not meet the configured confidence threshold are marked as Needs Review.
@@ -201,8 +181,6 @@ For these entries:
 
 This allows uncertain translations to be checked manually instead of automatically accepting potentially incorrect results.
 
----
-
 ## XLF Export
 
 Translated entries can be exported back into XLF files.
@@ -214,8 +192,6 @@ The exported file can then be used in the Business Central extension localizatio
 Translation context is also preserved during export.
 
 ![XLFExport](docs/XLFExport.png)
-
----
 
 # Extension Deployment
 
@@ -234,8 +210,6 @@ The deployment workflow:
 7. Updates translation application statistics and logs.
 8. Triggers automatic translation when configured.
 
----
-
 ## Translation Logs
 
 Translation Logs provide information about translation and import operations.
@@ -243,8 +217,6 @@ Translation Logs provide information about translation and import operations.
 They help track processing results, identify failures, and investigate issues.
 
 The logs contain information about the operation, status, processing timestamps, and error details when applicable.
-
----
 
 # Disclaimer
 
