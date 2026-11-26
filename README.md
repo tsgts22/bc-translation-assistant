@@ -181,6 +181,8 @@ For these entries:
 
 This allows uncertain translations to be checked manually instead of automatically accepting potentially incorrect results.
 
+![TranslationReview](docs/TranslationReview.png)
+
 ## XLF Export
 
 Translated entries can be exported back into XLF files.
