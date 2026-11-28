@@ -39,6 +39,63 @@ codeunit 50008 "Translation Project Mgt."
         Message(SummaryMsg, TranslatedCount, NotMatchedCount);
     end;
 
+    procedure TranslateDuplicates(AppId: Guid; LanguageCode: Code[10]; var TranslatedCount: Integer; var NeedsReviewCount: Integer)
+    var
+        SourceEntry: Record "Translation Entry";
+        TargetEntry: Record "Translation Entry";
+        TranslationAppMgt: Codeunit "Translation App Mgt.";
+        SourceTranslations: Dictionary of [Text, Text];
+        ConflictingTranslations: Dictionary of [Text, Boolean];
+        NormalizedSourceText: Text;
+        SourceTargetText: Text;
+    begin
+        Clear(TranslatedCount);
+        Clear(NeedsReviewCount);
+
+        SourceEntry.SetCurrentKey("App ID", "Language Code", Obsolete, "Target Text");
+        SourceEntry.SetLoadFields("Source Text", "Target Text");
+        SourceEntry.SetRange("App ID", AppId);
+        SourceEntry.SetRange("Language Code", LanguageCode);
+        SourceEntry.SetFilter("Target Text", '<>%1', '');
+        if SourceEntry.FindSet() then
+            repeat
+                NormalizedSourceText := LowerCase(SourceEntry."Source Text".Trim());
+                if NormalizedSourceText <> '' then
+                    if SourceTranslations.Get(NormalizedSourceText, SourceTargetText) then begin
+                        if (LowerCase(SourceTargetText.Trim()) <> LowerCase(SourceEntry."Target Text".Trim())) and
+                           not ConflictingTranslations.ContainsKey(NormalizedSourceText)
+                        then
+                            ConflictingTranslations.Add(NormalizedSourceText, true);
+                    end else
+                        SourceTranslations.Add(NormalizedSourceText, SourceEntry."Target Text");
+            until SourceEntry.Next() = 0;
+
+        TargetEntry.SetCurrentKey("App ID", "Translation Unit ID", "Language Code");
+        TargetEntry.SetRange("App ID", AppId);
+        TargetEntry.SetRange("Language Code", LanguageCode);
+        TargetEntry.SetRange(Obsolete, false);
+        TargetEntry.SetRange("Target Text", '');
+        if TargetEntry.FindSet(true) then
+            repeat
+                NormalizedSourceText := LowerCase(TargetEntry."Source Text".Trim());
+                if (NormalizedSourceText <> '') and SourceTranslations.Get(NormalizedSourceText, SourceTargetText) then begin
+                    TargetEntry.Validate("Target Text", SourceTargetText);
+
+                    if ConflictingTranslations.ContainsKey(NormalizedSourceText) then
+                        TargetEntry.Status := TargetEntry.Status::"Needs Review";
+
+                    TargetEntry.Modify(true);
+                    if ConflictingTranslations.ContainsKey(NormalizedSourceText) then
+                        NeedsReviewCount += 1
+                    else
+                        TranslatedCount += 1;
+                end;
+            until TargetEntry.Next() = 0;
+
+        if (TranslatedCount + NeedsReviewCount) > 0 then
+            TranslationAppMgt.RecalculateAppStatistics(AppId);
+    end;
+
     local procedure LoadSourceTranslations(SourceAppId: Guid; TargetLanguageCode: Code[10]; var SourceTranslations: Dictionary of [Text, Text])
     var
         SourceEntry: Record "Translation Entry";

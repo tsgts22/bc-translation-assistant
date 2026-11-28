@@ -158,6 +158,36 @@ page 50003 "Translation Entries"
                     CurrPage.Update(false);
                 end;
             }
+            action(TranslateDuplicates)
+            {
+                Caption = 'Translate Duplicates';
+                ApplicationArea = All;
+                Image = Translate;
+                ToolTip = 'Fill empty translations from matching entries in the current application and language.';
+
+                trigger OnAction()
+                var
+                    TranslationProjectMgt: Codeunit "Translation Project Mgt.";
+                    AppId: Guid;
+                    LanguageCode: Code[10];
+                    TranslatedCount: Integer;
+                    NeedsReviewCount: Integer;
+                begin
+                    AppId := Rec."App ID";
+                    LanguageCode := Rec."Language Code";
+                    if IsNullGuid(AppId) or (LanguageCode = '') then
+                        Error(MissingDuplicateContextErr);
+
+                    TranslationProjectMgt.TranslateDuplicates(AppId, LanguageCode, TranslatedCount, NeedsReviewCount);
+                    CurrPage.TranslationAppFactBox.Page.RefreshStatistics(AppId);
+                    CurrPage.Update(false);
+
+                    if (TranslatedCount + NeedsReviewCount) = 0 then
+                        Message(NoMatchingTranslationsMsg)
+                    else
+                        Message(DuplicateTranslationCompletedMsg, TranslatedCount, NeedsReviewCount);
+                end;
+            }
             action(ExportXlf)
             {
                 Caption = 'Export XLF';
@@ -227,6 +257,9 @@ page 50003 "Translation Entries"
             actionref(TranslateFromAnotherProject_Promoted; TranslateFromAnotherProject)
             {
             }
+            actionref(TranslateDuplicates_Promoted; TranslateDuplicates)
+            {
+            }
         }
     }
 
@@ -271,4 +304,7 @@ page 50003 "Translation Entries"
         SummaryMsg: Label '%1', Comment = '%1 = translation run summary';
         NoTargetAppErr: Label 'Open the translation entries for an application before choosing a source project.';
         ConfirmResetMsg: Label 'Reset translation for %1 selected entries?', Comment = '%1 = number of selected entries';
+        MissingDuplicateContextErr: Label 'Open the translation entries for an application and language before translating duplicates.';
+        NoMatchingTranslationsMsg: Label 'No matching translations found.';
+        DuplicateTranslationCompletedMsg: Label 'Duplicate translation completed.\Translated: %1\Needs Review: %2', Comment = '%1 = number of entries translated, %2 = number of entries needing review';
 }

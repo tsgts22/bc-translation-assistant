@@ -131,6 +131,25 @@ Obsolete entries are retained in the database rather than physically deleted.
 
 ![TranslationEntries](docs/TranslationEntries.png)
 
+## Translate Duplicates
+
+The application can automatically reuse existing translations for entries with matching source text within the same Translation Application and target language.
+
+The Translate Duplicates action:
+
+1. Finds existing translations, including obsolete entries, that can be used as translation sources.
+2. Identifies entries with matching source text, ignoring leading and trailing spaces and differences in letter case.
+3. Copies existing translations to matching active entries where the Target Text is empty.
+4. Marks entries as Translated when a single translation is available.
+5. Marks entries as Needs Review when multiple different translations exist, using the first available translation.
+6. Updates translation application statistics after processing.
+
+Existing translations are never overwritten, and obsolete entries are used only as translation sources, not modified.
+
+This functionality reuses translations within the same application and language without making external AI API calls.
+
+![TranslateDuplicates](docs/TranslateDuplicates.png)
+
 ## Translation Glossary
 
 The Translation Glossary stores predefined translations for frequently used terms.
@@ -166,6 +185,7 @@ Glossary translations are applied before AI processing.
 
 AI-generated translations are not automatically accepted when their confidence score is below the configured threshold.
 
+![AITranlationResult](docs/AITranlationResult.png)
 ![AITranlation](docs/AITranlation.png)
 
 ## Translation Review
