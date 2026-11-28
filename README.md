@@ -150,6 +150,25 @@ This functionality reuses translations within the same application and language 
 
 ![TranslateDuplicates](docs/TranslateDuplicates.png)
 
+## Translate from Another Project
+
+The application allows users to reuse existing translations from another Translation Application.
+
+To translate entries from another project:
+
+1. Open the Translation Entries page for the target application.
+2. Select the Translate from Another Project action.
+3. Select the source Translation Application from the list.
+4. The application finds matching translations in the selected source application using the target language configured in Translation Setup.
+5. Empty target translations in the current application are populated with the available translations.
+6. Translation application statistics are updated.
+
+Existing target translations are not overwritten.
+
+This functionality helps reuse translations across multiple applications and reduces repetitive manual translation work without making external AI API calls.
+
+![TranslateFromAnotherProject](docs/TranslateFromAnotherProject.png)
+
 ## Translation Glossary
 
 The Translation Glossary stores predefined translations for frequently used terms.

@@ -8,8 +8,10 @@ codeunit 50008 "Translation Project Mgt."
         TranslationEntry: Record "Translation Entry";
         TranslationAppMgt: Codeunit "Translation App Mgt.";
         SourceTranslations: Dictionary of [Text, Text];
+        EligibleEntryNos: List of [Integer];
         TargetLanguageCode: Code[10];
         TargetText: Text;
+        EntryNo: Integer;
         TranslatedCount, NotMatchedCount : Integer;
     begin
         if TargetAppId = SourceAppId then
@@ -25,13 +27,19 @@ codeunit 50008 "Translation Project Mgt."
         TranslationEntry.SetRange(Obsolete, false);
         if TranslationEntry.FindSet() then
             repeat
-                if SourceTranslations.Get(TranslationEntry."Source Text", TargetText) then begin
-                    TranslationEntry.Validate("Target Text", CopyStr(TargetText, 1, MaxStrLen(TranslationEntry."Target Text")));
-                    TranslationEntry.Modify(true);
-                    TranslatedCount += 1;
-                end else
-                    NotMatchedCount += 1;
+                EligibleEntryNos.Add(TranslationEntry."Entry No.");
             until TranslationEntry.Next() = 0;
+
+        foreach EntryNo in EligibleEntryNos do
+            if TranslationEntry.Get(EntryNo) then
+                if (TranslationEntry."App ID" = TargetAppId) and (TranslationEntry."Language Code" = TargetLanguageCode) and
+                not TranslationEntry.Obsolete and (TranslationEntry."Target Text" = '') then
+                    if SourceTranslations.Get(TranslationEntry."Source Text", TargetText) then begin
+                        TranslationEntry.Validate("Target Text", CopyStr(TargetText, 1, MaxStrLen(TranslationEntry."Target Text")));
+                        TranslationEntry.Modify(true);
+                        TranslatedCount += 1;
+                    end else
+                        NotMatchedCount += 1;
 
         if TranslatedCount > 0 then
             TranslationAppMgt.RecalculateAppStatistics(TargetAppId);
