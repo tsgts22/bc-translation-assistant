@@ -1,0 +1,1604 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="Translation Assistant">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 18887614 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation App</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation App - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 18887614 - Field 2766253784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>App ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation App - Field App ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 18887614 - Field 1256520770 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>App Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation App - Field App Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 18887614 - Field 1878075109 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Coverage %</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation App - Field Coverage % - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 18887614 - Field 3349416885 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Import Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation App - Field Last Import Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 18887614 - Field 1772640682 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Publisher</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation App - Field Publisher - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 18887614 - Field 3169205430 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source Language Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation App - Field Source Language Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 18887614 - Field 968791768 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Strings</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation App - Field Total Strings - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 18887614 - Field 3950361648 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translated Strings</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation App - Field Translated Strings - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 18887614 - Field 237762718 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Version</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation App - Field Version - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Deployment</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 2766253784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>App ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field App ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 1256520770 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>App Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field App Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 2803887650 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Attempt Count</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field Attempt Count - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 737724599 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deployment Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field Deployment Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 1400640745 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finished At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field Finished At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 4208767180 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Checked At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field Last Checked At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 401751910 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Error</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field Last Error - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 1848808116 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operation ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field Operation ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 2996397865 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Package ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field Package ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 3582151553 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Processing Started At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field Processing Started At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 619119249 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Processing Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field Processing Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 1772640682 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Publisher</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field Publisher - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 3944750556 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Started On</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field Started On - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4149336982 - Field 237762718 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Version</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Deployment - Field Version - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Entry</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 2934113556 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI Score</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field AI Score - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 3125558624 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI Suggestion</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field AI Suggestion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 2766253784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>App ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field App ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 2570673311 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Created At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field Created At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 2273653569 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Language Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field Language Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 139345763 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Obsolete</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field Obsolete - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 3222870172 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source Text</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field Source Text - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 2344968528 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target Text</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field Target Text - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 3004788060 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Unit ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field Translation Unit ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 1814464443 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field User - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2956566977 - Field 4285489247 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>XLF Context</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Entry - Field XLF Context - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4185186447 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Glossary</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Glossary - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4185186447 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Glossary - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4185186447 - Field 2273653569 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Language Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Glossary - Field Language Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4185186447 - Field 222620933 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Notes</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Glossary - Field Notes - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4185186447 - Field 684829173 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Source Term</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Glossary - Field Source Term - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4185186447 - Field 2535079209 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target Term</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Glossary - Field Target Term - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3118662617 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Log</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Log - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3118662617 - Field 2766253784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>App ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Log - Field App ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3118662617 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Entry No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Log - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3118662617 - Field 2852966117 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Error Message</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Log - Field Error Message - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3118662617 - Field 1400640745 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finished At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Log - Field Finished At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3118662617 - Field 2034429472 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Log Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Log - Field Log Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3118662617 - Field 1848808116 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operation ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Log - Field Operation ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3118662617 - Field 2589062571 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Processed Count</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Log - Field Processed Count - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3118662617 - Field 1799172615 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Run Summary</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Log - Field Run Summary - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3118662617 - Field 2014922888 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Started At</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Log - Field Started At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3118662617 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Log - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3118662617 - Field 2088047306 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target Language Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Log - Field Target Language Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3164786696 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3164786696 - Field 4167211741 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI Confidence Threshold</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Setup - Field AI Confidence Threshold - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3164786696 - Field 3931242731 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI Provider</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Setup - Field AI Provider - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3164786696 - Field 2818755830 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Auto Import</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Setup - Field Auto Import - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3164786696 - Field 1411251915 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Auto Translate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Setup - Field Auto Translate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3164786696 - Field 100554923 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Target Language Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Setup - Field Default Language - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3164786696 - Field 3434682406 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Deployment Retention Days</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Setup - Field Deployment Retention Days - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3164786696 - Field 1288209282 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gemini API Key</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Setup - Field Gemini API Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3164786696 - Field 4253846329 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Log Retention Days</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Setup - Field Log Retention Days - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3164786696 - Field 2302891725 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>OpenAI API Key</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Setup - Field OpenAI API Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3164786696 - Field 1663593181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Primary Key</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Translation Setup - Field Primary Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 3228007795" size-unit="char" translate="yes" xml:space="preserve">
+          <source>[Potentially sensitive diagnostic omitted]</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType DiagnosticWithheldMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 2714774647" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 HTTP %2: Could not read the response body. %3</source>
+          <note from="Developer" annotates="general" priority="2">%1 = AI provider, %2 = status code, %3 = platform error</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType HttpBodyErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 3067533483" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1: %2 %3</source>
+          <note from="Developer" annotates="general" priority="2">%1 = AI provider, %2 = request stage, %3 = platform error</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType HttpStageErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 1103916863" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 HTTP %2</source>
+          <note from="Developer" annotates="general" priority="2">%1 = AI provider, %2 = status code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType HttpStatusMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 3895367688" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invalid or empty JSON.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType InvalidJsonErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 232778209" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The AI provider returned an invalid translation response.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType InvalidResponseErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 112499586" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Valid JSON, but the expected JSON object was not returned.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType JsonObjectExpectedErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 2665065011" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 HTTP %2 (%3): %4</source>
+          <note from="Developer" annotates="general" priority="2">%1 = AI provider, %2 = HTTP status, %3 = response stage, %4 = JSON error</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType JsonStageErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 367778125" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The AI response contained missing, invalid, duplicate, or unexpected translation results.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType MissingResultsErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 4090211762" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure Translation Setup before starting AI translation.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType MissingSetupErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 3167957002" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Non-JSON response body: %1</source>
+          <note from="Developer" annotates="general" priority="2">%1 = sanitized response excerpt</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType NonJsonBodyMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 960873" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Could not send the HTTP request or obtain a response.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType NoResponseErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 2044932942" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Business Central did not provide additional error details.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType NoTransportDetailMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 1312674863" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Could not prepare the HTTP request.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType PrepareRequestErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 2954988357" size-unit="char" translate="yes" xml:space="preserve">
+          <source> (%1)</source>
+          <note from="Developer" annotates="general" priority="2">%1 = provider error code or status</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType ProviderIdentifierMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 716125637" size-unit="char" translate="yes" xml:space="preserve">
+          <source>[%1] %2</source>
+          <note from="Developer" annotates="general" priority="2">%1 = platform error code, %2 = platform error message</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType TransportDetailMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3997518285 - NamedType 185078595" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The selected AI provider is not supported.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation AI Mgt. - NamedType UnsupportedProviderErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 484319198 - NamedType 1204682609" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select a valid target language in Translation Setup before importing XLF files.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation App Mgt. - NamedType InvalidTargetLanguageErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 484319198 - NamedType 2324000907" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set up the target language in Translation Setup before importing XLF files.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation App Mgt. - NamedType TargetLanguageSetupErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 3307952536" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI review reasons: %1.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = list of review reasons and counts</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType AIReviewReasonsMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 410960326" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI translation was skipped because the selected provider has no API key.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType AISkippedMissingKeyMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 3911479781" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Conflicting glossary terms require manual review.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType AmbiguousGlossaryMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 1807954045" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ambiguous source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType AmbiguousSourceLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 889771235" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation could not finish recording its result. Check Translation Logs for any saved progress.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType FailureLogErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 2211521348" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Insufficient context</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType InsufficientContextLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 2430134332" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invalid format</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType InvalidFormatLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 2742250277" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The AI confidence threshold must be between 0 and 1.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType InvalidThresholdErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 2189922221" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Length limit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType LengthLimitLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 3738455742" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Low confidence</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType LowConfidenceLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 2430296740" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select an application before starting translation.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType MissingAppErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 3697937229" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select a valid target language in Translation Setup before starting translation.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType MissingLanguageErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 2507030299" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Configure Translation XLF Code for the source and target languages before using the AI translation service.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType MissingLanguageTagErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 1257894940" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Other or unspecified</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType OtherReviewReasonLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 2488393696" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 (%2)</source>
+          <note from="Developer" annotates="general" priority="2">%1 = review reason, %2 = number of entries</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType ReviewReasonCountMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 1425144624" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Glossary: %1. AI: %2. Needs review: %3. Failed: %4. Skipped: %5. Not processed: %6.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = glossary translations, %2 = AI translations, %3 = entries needing review, %4 = failed entries, %5 = skipped entries, %6 = unprocessed entries</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType RunSummaryMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 3314687153" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1\%2</source>
+          <note from="Developer" annotates="general" priority="2">%1 = counts from the translation run, %2 = error or warning</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType SummaryWithErrorMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3627621016 - NamedType 4168631356" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation stopped unexpectedly. Results saved before the failure were kept.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Auto Mgt. - NamedType UnexpectedFailureErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 858658319 - NamedType 401505832" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Business Central did not return this deployment operation after refreshing its status.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Job - NamedType DeploymentOperationMissingAfterRefreshErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 858658319 - NamedType 1882845502" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Business Central reports that the deployment operation was not found.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Job - NamedType DeploymentOperationNotFoundErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 858658319 - NamedType 1904940237" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Business Central reported that the deployment operation failed.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Job - NamedType DeploymentReportedFailureErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 858658319 - NamedType 196972722" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Could not refresh deployment status for operation %1.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = deployment operation ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Job - NamedType RefreshDeploymentStatusFailedErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 858658319 - NamedType 1361736191" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Could not retrieve deployment status entries for operation %1.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = deployment operation ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Job - NamedType RetrieveDeploymentStatusFailedErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 858658319 - NamedType 4128833356" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Business Central returned Unknown for deployment operation %1.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = deployment operation ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Job - NamedType UnknownDeploymentStatusErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 858658319 - NamedType 4258931707" size-unit="char" translate="yes" xml:space="preserve">
+          <source>XLF import failed for deployment operation %1.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = deployment operation ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Job - NamedType XlfImportFailedErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2860581614 - NamedType 4259036455" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The extension name is too long for Translation Deployment.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Proc. - NamedType ExtensionNameTooLongErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2860581614 - NamedType 1558633260" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The extension version is too long for Translation App.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Proc. - NamedType ExtensionVersionTooLongErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2860581614 - NamedType 891444512" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1</source>
+          <note from="Developer" annotates="general" priority="2">%1 = import error message</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Proc. - NamedType ImportErrorFormatLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2860581614 - NamedType 1187343537" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No installed extension found matching name "%1", publisher "%2", and version %3.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = extension name, %2 = publisher name, %3 = version</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Proc. - NamedType InstalledExtensionNotFoundErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2860581614 - NamedType 736701393" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Operation %1: %2</source>
+          <note from="Developer" annotates="general" priority="2">%1 = operation ID, %2 = error message</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Proc. - NamedType OperationFailurePrefixLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2860581614 - NamedType 2938792764" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Business Central could not provide source for package %1.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = package ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Proc. - NamedType PackageSourceUnavailableErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2860581614 - NamedType 202238342" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The publisher name is too long for Translation Deployment.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Deployment Proc. - NamedType PublisherNameTooLongErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4115916197 - NamedType 3590474591" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check the API key and model access.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Gemini Provider - NamedType AuthenticationErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4115916197 - NamedType 347354170" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check billing and available credits.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Gemini Provider - NamedType BillingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4115916197 - NamedType 3661012298" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gemini blocked the translation request or response.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Gemini Provider - NamedType BlockedResponseErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4115916197 - NamedType 3112697404" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gemini did not complete the translation response.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Gemini Provider - NamedType IncompleteResponseErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4115916197 - NamedType 232778209" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The JSON did not match the expected Gemini response structure.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Gemini Provider - NamedType InvalidResponseErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4115916197 - NamedType 874185374" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The rate limit or usage quota was reached.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Gemini Provider - NamedType RateLimitErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4115916197 - NamedType 230437075" size-unit="char" translate="yes" xml:space="preserve">
+          <source>response body</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Gemini Provider - NamedType ResponseBodyLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4115916197 - NamedType 3896832821" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gemini HTTP %1 (response structure): %2</source>
+          <note from="Developer" annotates="general" priority="2">%1 = HTTP status code, %2 = response error</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Gemini Provider - NamedType ResponseStructureErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 4115916197 - NamedType 1014974368" size-unit="char" translate="yes" xml:space="preserve">
+          <source>structured output</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Gemini Provider - NamedType StructuredOutputLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2326962327 - NamedType 1453957919" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translate from Glossary completed.\\Translated entries: %1\Entries without a matching glossary term: %2\Entries skipped because the glossary translation is empty: %3</source>
+          <note from="Developer" annotates="general" priority="2">%1 = number of translated entries, %2 = number of entries without a glossary match, %3 = number of entries skipped due to an empty glossary translation</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Glossary Mgt. - NamedType SummaryMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3509945056 - NamedType 891444512" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1</source>
+          <note from="Developer" annotates="general" priority="2">%1 = import error message</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Manual Import - NamedType ImportErrorFormatLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3509945056 - NamedType 2166526642" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The selected installed extension has no package ID.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Manual Import - NamedType MissingPackageIdErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3509945056 - NamedType 2702904094" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Business Central could not provide source for package %1.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = package ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Manual Import - NamedType PackageSourceErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2975683810 - NamedType 3590474591" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Check the API key and model access.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation OpenAI Provider - NamedType AuthenticationErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2975683810 - NamedType 3112697404" size-unit="char" translate="yes" xml:space="preserve">
+          <source>OpenAI returned an incomplete translation response.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation OpenAI Provider - NamedType IncompleteResponseErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2975683810 - NamedType 232778209" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The JSON did not match the expected OpenAI response structure.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation OpenAI Provider - NamedType InvalidResponseErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2975683810 - NamedType 874185374" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The rate limit or usage quota was reached.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation OpenAI Provider - NamedType RateLimitErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2975683810 - NamedType 2185969689" size-unit="char" translate="yes" xml:space="preserve">
+          <source>OpenAI refused to process the translation batch.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation OpenAI Provider - NamedType RefusalErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2975683810 - NamedType 230437075" size-unit="char" translate="yes" xml:space="preserve">
+          <source>response body</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation OpenAI Provider - NamedType ResponseBodyLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2975683810 - NamedType 3896832821" size-unit="char" translate="yes" xml:space="preserve">
+          <source>OpenAI HTTP %1 (response structure): %2</source>
+          <note from="Developer" annotates="general" priority="2">%1 = HTTP status code, %2 = response error</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation OpenAI Provider - NamedType ResponseStructureErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 2975683810 - NamedType 1014974368" size-unit="char" translate="yes" xml:space="preserve">
+          <source>structured output</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation OpenAI Provider - NamedType StructuredOutputLbl</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1932757970 - NamedType 1270134334" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select a different project as the source for translations.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Project Mgt. - NamedType SameProjectErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1932757970 - NamedType 1453957919" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translate from Another Project completed.\\Translated entries: %1\Entries without a matching source translation: %2</source>
+          <note from="Developer" annotates="general" priority="2">%1 = number of translated entries, %2 = number of entries without a matching source translation</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation Project Mgt. - NamedType SummaryMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3905713191 - NamedType 1204682609" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select a valid target language in Translation Setup before exporting XLF files.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Export - NamedType InvalidTargetLanguageErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3905713191 - NamedType 3680112931" size-unit="char" translate="yes" xml:space="preserve">
+          <source>There are no translation entries to export for this app and target language.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Export - NamedType NoTranslationEntriesMsg</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3905713191 - NamedType 3987757602" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The source language has not been set for Translation App %1.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Translation App name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Export - NamedType SourceLanguageMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3905713191 - NamedType 3066493061" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The source language for Translation App %1 is not configured.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Translation App name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Export - NamedType SourceLanguageNotConfiguredErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3905713191 - NamedType 1480138045" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The XLF language code is not configured for the source language of Translation App %1.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Translation App name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Export - NamedType SourceXlfCodeMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3905713191 - NamedType 2289627129" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The target language selected in Translation Setup is not configured.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Export - NamedType TargetLanguageNotConfiguredErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3905713191 - NamedType 2324000907" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Set up the target language in Translation Setup before exporting XLF files.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Export - NamedType TargetLanguageSetupErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3905713191 - NamedType 2984229521" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The XLF language code is not configured for target language %1.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = target language code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Export - NamedType TargetXlfCodeMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3905713191 - NamedType 1296598848" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Translation App was not found.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Export - NamedType TranslationAppNotFoundErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3905713191 - NamedType 399596826" size-unit="char" translate="yes" xml:space="preserve">
+          <source>urn:oasis:names:tc:xliff:document:1.2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Export - NamedType XliffNamespace</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3905713191 - NamedType 3749698518" size-unit="char" translate="yes" xml:space="preserve">
+          <source>http://www.w3.org/XML/1998/namespace</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Export - NamedType XmlNamespace</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3019435336 - NamedType 3853464398" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation unit ID %1 occurs more than once in the XLF file.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = translation unit ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Import - NamedType DuplicateTranslationUnitIdErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3019435336 - NamedType 174702040" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The XLF file contains a missing or too long translation unit ID.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Import - NamedType InvalidTranslationUnitIdErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3019435336 - NamedType 2103253219" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation unit %1 has missing or too long source text.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = translation unit ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Import - NamedType InvalidTranslationUnitSourceTextErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3019435336 - NamedType 1714720014" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The XLF file contains no translation units.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Import - NamedType NoTranslationUnitsErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3019435336 - NamedType 372608036" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The ZIP contains no valid XLF file to import.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Import - NamedType NoValidXlfErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3019435336 - NamedType 2959558675" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The ZIP contains multiple priority XLF files with different source-language and target-language codes; the import file is ambiguous.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Import - NamedType PriorityXlfAmbiguousErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3019435336 - NamedType 3172012685" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Could not extract the selected XLF file.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Import - NamedType SelectedXlfExtractionErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3019435336 - NamedType 1598674550" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The ZIP contains multiple source-only XLF files with equal source-language and target-language codes; the import file is ambiguous.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Import - NamedType SourceOnlyXlfAmbiguousErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3019435336 - NamedType 1296598848" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation App %1 was not found.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Translation App ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Import - NamedType TranslationAppNotFoundErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3019435336 - NamedType 3015510798" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation unit %1 has too long target text.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = translation unit ID</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Import - NamedType TranslationUnitTargetTextTooLongErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3019435336 - NamedType 3127996729" size-unit="char" translate="yes" xml:space="preserve">
+          <source>XLF file %1 could not be validated.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = XLF file name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Translation XLF Import - NamedType XlfValidationFailedErr</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation App</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Control 2766253784 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique ID of the application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Control App ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Control 1256520770 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the application name.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Control App Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Control 3349416885 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the application was last imported.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Control Last Import Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Control 1772640682 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the application publisher.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Control Publisher - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Control 3169205430 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the source language detected from the imported XLF file.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Control Source Language Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Control 237762718 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the application version.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Control Version - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Control 84074407 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Statistics</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Control Statistics - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Control 1878075109 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the translation coverage percentage of the application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Control Coverage % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Control 968791768 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the total number of strings in the application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Control Total Strings - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Control 3950361648 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of translated strings in the application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Control Translated Strings - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Action 1703713547 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View translation entries for this application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Action TranslationEntries - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4084042874 - Action 1703713547 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Entries</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App Card - Action TranslationEntries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1624239761 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Statistics</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App FactBox - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1624239761 - Control 84074407 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Statistics</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App FactBox - Control Statistics - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1624239761 - Control 1878075109 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the translation coverage percentage of the application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App FactBox - Control Coverage % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1624239761 - Control 968791768 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the total number of strings in the application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App FactBox - Control Total Strings - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1624239761 - Control 3950361648 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of translated strings in the application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation App FactBox - Control Translated Strings - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Apps</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - NamedType 3459897260" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The selected extension name, publisher, or version is too long to store in Translation Apps.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - NamedType AppDetailsTooLongErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - NamedType 4088542119" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The installed extension could not be imported. %1</source>
+          <note from="Developer" annotates="general" priority="2">%1 = error details</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - NamedType ImportFailedDetailsMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - NamedType 2006026321" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The installed extension could not be imported.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - NamedType ImportFailedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - NamedType 2716820127" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Existing App,Create New App</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - NamedType ImportOptions</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - NamedType 371006369" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Processed %1 translation entries from %2, version %3.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = entry count, %2 = application name, %3 = installed version</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - NamedType ImportSucceededMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - NamedType 3088287122" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The XLF file could not be imported. %1</source>
+          <note from="Developer" annotates="general" priority="2">%1 = import error details</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - NamedType ImportXlfErrorMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - NamedType 5697602" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The XLF file could not be imported.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - NamedType ImportXlfFallbackErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - NamedType 3713946964" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import XLF</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - NamedType ImportXlfMenuCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - NamedType 3476982871" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Imported %1 translation entries from %2.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = imported translation entry count, %2 = XLF file name</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - NamedType ImportXlfSuccessMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - NamedType 345714831" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The selected installed extension has no app ID.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - NamedType MissingAppIdErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - NamedType 74714006" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No installed extensions were found.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - NamedType NoInstalledAppsMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - NamedType 3687814726" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select an XLF file</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - NamedType SelectXlfFilePromptLbl</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Control 1256520770 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the application name.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Control App Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Control 1878075109 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the translation coverage percentage of the application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Control Coverage % - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Control 3349416885 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the application was last imported.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Control Last Import Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Control 1772640682 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the application publisher.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Control Publisher - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Control 968791768 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the total number of strings in the application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Control Total Strings - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Control 3950361648 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of translated strings in the application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Control Translated Strings - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Control 237762718 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the application version.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Control Version - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Action 2391033458 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export translation entries for the selected app as an XLF file.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Action ExportXlf - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Action 2391033458 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export XLF</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Action ExportXlf - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Action 1851046169 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import translations from a single XLF file.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Action ImportXlf - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Action 1851046169 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import XLF</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Action ImportXlf - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Action 1514883969 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open Translation Setup.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Action Setup - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Action 1514883969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Action Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Action 2773402662 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View translation entries for the selected app.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Action ShowTranslationEntries - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Action 2773402662 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Entries</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Action ShowTranslationEntries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Action 2909450784 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View processing history for this application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Action TranslationLogs - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Action 2909450784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Logs</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Action TranslationLogs - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Action 3528206858 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import translations from a selected installed extension version and register the application if needed.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Action UpdateTranslationsFromApp - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2122086059 - Action 3528206858 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Update Translations from App</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Apps - Action UpdateTranslationsFromApp - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Entries</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - NamedType 4023153530" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reset translation for %1 selected entries?</source>
+          <note from="Developer" annotates="general" priority="2">%1 = number of selected entries</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - NamedType ConfirmResetMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - NamedType 3355858724" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Duplicate translation completed.\Translated: %1\Needs Review: %2</source>
+          <note from="Developer" annotates="general" priority="2">%1 = number of entries translated, %2 = number of entries needing review</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - NamedType DuplicateTranslationCompletedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - NamedType 2430296740" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the translation entries for an application before starting translation.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - NamedType MissingAppErr</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - NamedType 585789107" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the translation entries for an application and language before translating duplicates.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - NamedType MissingDuplicateContextErr</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - NamedType 3774778757" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No matching translations found.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - NamedType NoMatchingTranslationsMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - NamedType 3153739504" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Open the translation entries for an application before choosing a source project.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - NamedType NoTargetAppErr</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - NamedType 1453957919" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1</source>
+          <note from="Developer" annotates="general" priority="2">%1 = translation run summary</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - NamedType SummaryMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Control 2934113556 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the AI score of the translation unit.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Control AI Score - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Control 3125558624 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the AI suggestion for the translation unit.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Control AI Suggestion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Control 2273653569 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the language code of the translation unit.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Control Language Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Control 139345763 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Indicates whether this translation unit is absent from the latest imported XLF file for its app and language.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Control Obsolete - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Control 3222870172 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the source text of the translation unit.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Control Source Text - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the status of the translation unit.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Control 577209412 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the creation date and time of the translation unit.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Control SystemCreatedAt - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Control 2453272523 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the last modification date and time of the translation unit.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Control SystemModifiedAt - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Control 2344968528 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the target text of the translation unit.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Control Target Text - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Control 3004788060 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique ID of the translation unit.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Control Translation Unit ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Control 1814464443 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the user who last modified the translation unit.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Control User - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 2391033458 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export all translation entries for this app and the target language as an XLF file.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action ExportXlf - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 2391033458 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export XLF</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action ExportXlf - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 3440663386 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Clear the translation and AI approval of the selected entries and set their status to Pending.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action ResetTranslation - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 3440663386 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reset Translation</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action ResetTranslation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 2103044874 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fill empty translations for this application from the glossary and, for remaining entries, from OpenAI.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action Translate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 2103044874 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action Translate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 3354261526 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fill empty translations from matching entries in the current application and language.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action TranslateDuplicates - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 3354261526 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translate Duplicates</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action TranslateDuplicates - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 3345464866 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fill empty translations from another Translation App using the target language from Translation Setup.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action TranslateFromAnotherProject - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 3345464866 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translate from Another Project</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action TranslateFromAnotherProject - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 1599407442 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fill the empty target texts of this app from matching glossary terms for the target language from Translation Setup.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action TranslateFromGlossary - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 1599407442 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translate from Glossary</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action TranslateFromGlossary - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 2909450784 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View processing history for this application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action TranslationLogs - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3480198715 - Action 2909450784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Logs</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Entries - Action TranslationLogs - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4185186447 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Glossary</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Glossary - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4185186447 - Control 2273653569 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the target language.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Glossary - Control Language Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4185186447 - Control 222620933 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies additional context for the term.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Glossary - Control Notes - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4185186447 - Control 684829173 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the source term.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Glossary - Control Source Term - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4185186447 - Control 2535079209 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the translated term.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Glossary - Control Target Term - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4115312419 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Installed Applications</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Installed Apps - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4115312419 - Control 2766253784 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique ID of the installed application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Installed Apps - Control App ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4115312419 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the installed application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Installed Apps - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4115312419 - Control 1772640682 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the publisher of the installed application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Installed Apps - Control Publisher - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4115312419 - Control 237762718 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the version of the installed application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Installed Apps - Control Version - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4115312419 - Control 237762718 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Version</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Installed Apps - Control Version - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2334984784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Logs</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Logs - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2334984784 - Control 2766253784 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the application ID associated with the translation log.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Logs - Control App ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2334984784 - Control 883711285 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the entry number of the translation log.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Logs - Control Entry No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2334984784 - Control 2852966117 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the error message of the translation log.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Logs - Control Error Message - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2334984784 - Control 1400640745 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the translation log finished.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Logs - Control Finished At - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2334984784 - Control 2034429472 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the type of the translation log.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Logs - Control Log Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2334984784 - Control 2589062571 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of processed items in the translation log.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Logs - Control Processed Count - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2334984784 - Control 1799172615 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the outcome counts for the translation run.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Logs - Control Run Summary - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2334984784 - Control 2014922888 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the translation log started.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Logs - Control Started At - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2334984784 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the status of the translation log.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Logs - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2334984784 - Control 2088047306 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the target language used for the translation run.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Logs - Control Target Language Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 1029728277 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>AI Translation</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control AITranslation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 4167211741 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the minimum AI confidence, from 0 to 1, required to accept a translation.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control AI Confidence Threshold - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 3931242731 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies which service translates entries that have no glossary match. AI translation is skipped when the selected provider has no API key.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control AI Provider - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 1288209282 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Google AI Studio API key used when Gemini is selected. Clear the field to remove the key. Review Google's data-use terms before sending translation text and XLF context.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control Gemini API Key - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 1288209282 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gemini API Key</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control Gemini API Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 2302891725 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the OpenAI API key used when OpenAI is selected. Clear the field to remove the key. Only send translation text and XLF context approved for external processing.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control OpenAI API Key - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 2302891725 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>OpenAI API Key</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control OpenAI API Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 3957858825 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Automation</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control Automation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 2818755830 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether imports should run automatically.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control Auto Import - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 1411251915 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies whether translations should be generated automatically.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control Auto Translate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 100554923 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the target language used for translations of all applications.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control Default Language - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 3434682406 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many days completed and failed deployment records are retained.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control Deployment Retention Days - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3164786696 - Control 4253846329 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many days translation logs are retained.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Translation Setup - Control Log Retention Days - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 2823798330 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create Translation App</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Translation New App - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2823798330 - NamedType 767290560" size-unit="char" translate="yes" xml:space="preserve">
+          <source>App ID must not be empty.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Translation New App - NamedType EmptyAppIdErr</note>
+        </trans-unit>
+        <trans-unit id="Report 2823798330 - Control 1734147128 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the unique identifier of the application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Translation New App - Control AppId - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 2823798330 - Control 1734147128 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>App ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Translation New App - Control AppId - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2823798330 - Control 1683930818 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the application. Use the lookup to select an installed application.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Translation New App - Control AppName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 2823798330 - Control 1683930818 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>App Name</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Translation New App - Control AppName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2823798330 - Control 2014750533 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the application version.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Translation New App - Control AppVersion - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 2823798330 - Control 2014750533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Version</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Translation New App - Control AppVersion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2823798330 - Control 1772640682 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the application publisher.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Translation New App - Control Publisher - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Report 2823798330 - Control 1772640682 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Publisher</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Translation New App - Control Publisher - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1750020835 - Control 630057400 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1750020835">
+          <source>Specifies the language code used in XLF translation files.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Languages - Control Translation XLF Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4093990710 - Field 630057400 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 4093990710">
+          <source>Translation XLF Code</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Language - Field Translation XLF Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1586526358 - EnumValue 3316797643 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gemini</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation AI Provider Type - EnumValue Gemini - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1586526358 - EnumValue 762538288 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>OpenAI</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation AI Provider Type - EnumValue OpenAI - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3278028856 - EnumValue 3665605423 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completed</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Deploy Status - EnumValue Completed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3278028856 - EnumValue 3826689261 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Failed</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Deploy Status - EnumValue Failed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3278028856 - EnumValue 3481143665 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pending</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Deploy Status - EnumValue Pending - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3278028856 - EnumValue 3862845261 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Processing</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Deploy Status - EnumValue Processing - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 4185212962 - EnumValue 3665605423 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completed</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Deployment Status - EnumValue Completed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 4185212962 - EnumValue 3826689261 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Failed</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Deployment Status - EnumValue Failed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 4185212962 - EnumValue 356416822 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>In Progress</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Deployment Status - EnumValue InProgress - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 4185212962 - EnumValue 3133017589 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Not Found</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Deployment Status - EnumValue NotFound - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 4185212962 - EnumValue 4294440508 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unknown</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Deployment Status - EnumValue Unknown - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1042288357 - EnumValue 3665605423 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Completed</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Log Status - EnumValue Completed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1042288357 - EnumValue 3826689261 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Failed</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Log Status - EnumValue Failed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1042288357 - EnumValue 549160309 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Needs Review</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Log Status - EnumValue Needs Review - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1042288357 - EnumValue 3481143665 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pending</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Log Status - EnumValue Pending - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1042288357 - EnumValue 1752522425 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Running</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Log Status - EnumValue Running - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2724001409 - EnumValue 3201496503 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Log Type - EnumValue Import - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2724001409 - EnumValue 1358710565 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translation</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Log Type - EnumValue Translation - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3768825065 - EnumValue 3826689261 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Failed</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Status - EnumValue Failed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3768825065 - EnumValue 549160309 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Needs Review</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Status - EnumValue Needs Review - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3768825065 - EnumValue 3481143665 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pending</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Status - EnumValue Pending - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 3768825065 - EnumValue 2498918022 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Translated</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Translation Status - EnumValue Translated - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
